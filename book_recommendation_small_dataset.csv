@@ -1,0 +1,241 @@
+﻿User_ID,Book_ID,Book_Title,Genre,Author,Rating,Description
+U001,B002,Stars Beyond Earth,Science Fiction,M. Khan,2,A space crew discovers a distant world and its secrets.
+U001,B003,The Last Algorithm,Technology,S. Ahmed,3,A young programmer solves a challenging artificial intelligence puzzle.
+U001,B004,Rivers of Time,Fantasy,N. Ali,5,A magical journey through kingdoms connected by ancient rivers.
+U001,B009,Midnight Evidence,Mystery,R. Shah,3,A journalist follows clues to uncover the truth.
+U001,B010,Robots Among Us,Science Fiction,S. Ahmed,3,"A story about robots, friendship, and the future of society."
+U001,B013,The Empty Station,Mystery,H. Malik,5,A railway station becomes the centre of a puzzling case.
+U001,B015,Machine Learning Made Simple,Technology,A. Siddiqui,3,Simple examples explain the foundations of machine learning.
+U001,B018,The Lunar Colony,Science Fiction,M. Khan,3,Families build a new community on the Moon.
+U001,B020,The Silver Phoenix,Fantasy,N. Ali,5,A legendary bird brings hope to a troubled kingdom.
+U001,B024,The Wizard's Promise,Fantasy,Z. Iqbal,4,A young wizard must keep a difficult promise.
+U001,B026,Digital Worlds,Science Fiction,R. Shah,4,People explore a virtual world that feels almost real.
+U001,B028,The Moonlit Castle,Fantasy,N. Ali,5,Friends discover a castle that appears only at night.
+U002,B003,The Last Algorithm,Technology,S. Ahmed,5,A young programmer solves a challenging artificial intelligence puzzle.
+U002,B006,Journey to Mars,Science Fiction,F. Noor,3,Explorers prepare for life on a new planet.
+U002,B007,Python for Everyone,Technology,A. Siddiqui,4,A beginner-friendly guide to learning Python programming.
+U002,B009,Midnight Evidence,Mystery,R. Shah,4,A journalist follows clues to uncover the truth.
+U002,B012,The Dragon's Map,Fantasy,N. Ali,2,A mysterious map guides friends on a magical adventure.
+U002,B021,The Forgotten Key,Mystery,A. Rahman,4,An old key reveals secrets hidden for generations.
+U002,B022,Ocean Planet,Science Fiction,F. Noor,4,Scientists explore a planet covered by a vast ocean.
+U002,B026,Digital Worlds,Science Fiction,R. Shah,2,People explore a virtual world that feels almost real.
+U002,B027,Python Projects Lab,Technology,M. Khan,4,Hands-on beginner projects using Python.
+U002,B028,The Moonlit Castle,Fantasy,N. Ali,4,Friends discover a castle that appears only at night.
+U002,B029,Case of the Blue Letter,Mystery,A. Rahman,3,A mysterious letter sends an investigator searching for answers.
+U002,B030,Future of Computing,Technology,S. Ahmed,4,An accessible look at new ideas in computer technology.
+U003,B003,The Last Algorithm,Technology,S. Ahmed,3,A young programmer solves a challenging artificial intelligence puzzle.
+U003,B007,Python for Everyone,Technology,A. Siddiqui,2,A beginner-friendly guide to learning Python programming.
+U003,B009,Midnight Evidence,Mystery,R. Shah,5,A journalist follows clues to uncover the truth.
+U003,B011,Data Science Basics,Technology,M. Khan,2,An introduction to data analysis and machine learning.
+U003,B013,The Empty Station,Mystery,H. Malik,4,A railway station becomes the centre of a puzzling case.
+U003,B015,Machine Learning Made Simple,Technology,A. Siddiqui,3,Simple examples explain the foundations of machine learning.
+U003,B016,The Enchanted Library,Fantasy,Z. Iqbal,3,Books in an old library open doors to another world.
+U003,B019,Web Development Guide,Technology,S. Ahmed,3,Learn how websites are designed and built.
+U003,B021,The Forgotten Key,Mystery,A. Rahman,5,An old key reveals secrets hidden for generations.
+U003,B023,Artificial Intelligence Today,Technology,A. Siddiqui,2,Real-world applications of AI explained for learners.
+U003,B027,Python Projects Lab,Technology,M. Khan,3,Hands-on beginner projects using Python.
+U003,B030,Future of Computing,Technology,S. Ahmed,2,An accessible look at new ideas in computer technology.
+U004,B003,The Last Algorithm,Technology,S. Ahmed,4,A young programmer solves a challenging artificial intelligence puzzle.
+U004,B004,Rivers of Time,Fantasy,N. Ali,3,A magical journey through kingdoms connected by ancient rivers.
+U004,B005,The Hidden Portrait,Mystery,H. Malik,4,A missing painting leads to a family mystery.
+U004,B006,Journey to Mars,Science Fiction,F. Noor,3,Explorers prepare for life on a new planet.
+U004,B013,The Empty Station,Mystery,H. Malik,4,A railway station becomes the centre of a puzzling case.
+U004,B014,Beyond the Galaxy,Science Fiction,F. Noor,2,An astronaut searches for signs of life beyond Earth.
+U004,B015,Machine Learning Made Simple,Technology,A. Siddiqui,5,Simple examples explain the foundations of machine learning.
+U004,B020,The Silver Phoenix,Fantasy,N. Ali,3,A legendary bird brings hope to a troubled kingdom.
+U004,B021,The Forgotten Key,Mystery,A. Rahman,4,An old key reveals secrets hidden for generations.
+U004,B022,Ocean Planet,Science Fiction,F. Noor,2,Scientists explore a planet covered by a vast ocean.
+U004,B027,Python Projects Lab,Technology,M. Khan,3,Hands-on beginner projects using Python.
+U004,B028,The Moonlit Castle,Fantasy,N. Ali,1,Friends discover a castle that appears only at night.
+U005,B004,Rivers of Time,Fantasy,N. Ali,5,A magical journey through kingdoms connected by ancient rivers.
+U005,B006,Journey to Mars,Science Fiction,F. Noor,4,Explorers prepare for life on a new planet.
+U005,B009,Midnight Evidence,Mystery,R. Shah,3,A journalist follows clues to uncover the truth.
+U005,B010,Robots Among Us,Science Fiction,S. Ahmed,4,"A story about robots, friendship, and the future of society."
+U005,B017,A Study in Shadows,Mystery,R. Shah,4,A student detective solves a series of clever riddles.
+U005,B021,The Forgotten Key,Mystery,A. Rahman,4,An old key reveals secrets hidden for generations.
+U005,B023,Artificial Intelligence Today,Technology,A. Siddiqui,3,Real-world applications of AI explained for learners.
+U005,B024,The Wizard's Promise,Fantasy,Z. Iqbal,3,A young wizard must keep a difficult promise.
+U005,B025,The Clockmaker's Secret,Mystery,H. Malik,3,A broken clock holds the clue to a strange disappearance.
+U005,B026,Digital Worlds,Science Fiction,R. Shah,3,People explore a virtual world that feels almost real.
+U005,B029,Case of the Blue Letter,Mystery,A. Rahman,4,A mysterious letter sends an investigator searching for answers.
+U005,B030,Future of Computing,Technology,S. Ahmed,4,An accessible look at new ideas in computer technology.
+U006,B002,Stars Beyond Earth,Science Fiction,M. Khan,3,A space crew discovers a distant world and its secrets.
+U006,B003,The Last Algorithm,Technology,S. Ahmed,2,A young programmer solves a challenging artificial intelligence puzzle.
+U006,B005,The Hidden Portrait,Mystery,H. Malik,3,A missing painting leads to a family mystery.
+U006,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,3,A brave traveller enters a kingdom protected by magic.
+U006,B010,Robots Among Us,Science Fiction,S. Ahmed,2,"A story about robots, friendship, and the future of society."
+U006,B016,The Enchanted Library,Fantasy,Z. Iqbal,4,Books in an old library open doors to another world.
+U006,B018,The Lunar Colony,Science Fiction,M. Khan,2,Families build a new community on the Moon.
+U006,B019,Web Development Guide,Technology,S. Ahmed,1,Learn how websites are designed and built.
+U006,B020,The Silver Phoenix,Fantasy,N. Ali,5,A legendary bird brings hope to a troubled kingdom.
+U006,B024,The Wizard's Promise,Fantasy,Z. Iqbal,4,A young wizard must keep a difficult promise.
+U006,B025,The Clockmaker's Secret,Mystery,H. Malik,5,A broken clock holds the clue to a strange disappearance.
+U006,B029,Case of the Blue Letter,Mystery,A. Rahman,5,A mysterious letter sends an investigator searching for answers.
+U007,B001,The Silent Forest,Mystery,A. Rahman,5,A detective investigates unusual events in a quiet village.
+U007,B003,The Last Algorithm,Technology,S. Ahmed,3,A young programmer solves a challenging artificial intelligence puzzle.
+U007,B004,Rivers of Time,Fantasy,N. Ali,4,A magical journey through kingdoms connected by ancient rivers.
+U007,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,5,A brave traveller enters a kingdom protected by magic.
+U007,B011,Data Science Basics,Technology,M. Khan,3,An introduction to data analysis and machine learning.
+U007,B012,The Dragon's Map,Fantasy,N. Ali,4,A mysterious map guides friends on a magical adventure.
+U007,B015,Machine Learning Made Simple,Technology,A. Siddiqui,4,Simple examples explain the foundations of machine learning.
+U007,B017,A Study in Shadows,Mystery,R. Shah,5,A student detective solves a series of clever riddles.
+U007,B018,The Lunar Colony,Science Fiction,M. Khan,3,Families build a new community on the Moon.
+U007,B019,Web Development Guide,Technology,S. Ahmed,3,Learn how websites are designed and built.
+U007,B025,The Clockmaker's Secret,Mystery,H. Malik,4,A broken clock holds the clue to a strange disappearance.
+U007,B029,Case of the Blue Letter,Mystery,A. Rahman,5,A mysterious letter sends an investigator searching for answers.
+U008,B004,Rivers of Time,Fantasy,N. Ali,3,A magical journey through kingdoms connected by ancient rivers.
+U008,B007,Python for Everyone,Technology,A. Siddiqui,3,A beginner-friendly guide to learning Python programming.
+U008,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,2,A brave traveller enters a kingdom protected by magic.
+U008,B014,Beyond the Galaxy,Science Fiction,F. Noor,5,An astronaut searches for signs of life beyond Earth.
+U008,B016,The Enchanted Library,Fantasy,Z. Iqbal,2,Books in an old library open doors to another world.
+U008,B019,Web Development Guide,Technology,S. Ahmed,3,Learn how websites are designed and built.
+U008,B021,The Forgotten Key,Mystery,A. Rahman,5,An old key reveals secrets hidden for generations.
+U008,B023,Artificial Intelligence Today,Technology,A. Siddiqui,4,Real-world applications of AI explained for learners.
+U008,B026,Digital Worlds,Science Fiction,R. Shah,5,People explore a virtual world that feels almost real.
+U008,B028,The Moonlit Castle,Fantasy,N. Ali,3,Friends discover a castle that appears only at night.
+U008,B029,Case of the Blue Letter,Mystery,A. Rahman,5,A mysterious letter sends an investigator searching for answers.
+U008,B030,Future of Computing,Technology,S. Ahmed,2,An accessible look at new ideas in computer technology.
+U009,B002,Stars Beyond Earth,Science Fiction,M. Khan,4,A space crew discovers a distant world and its secrets.
+U009,B003,The Last Algorithm,Technology,S. Ahmed,4,A young programmer solves a challenging artificial intelligence puzzle.
+U009,B004,Rivers of Time,Fantasy,N. Ali,3,A magical journey through kingdoms connected by ancient rivers.
+U009,B005,The Hidden Portrait,Mystery,H. Malik,5,A missing painting leads to a family mystery.
+U009,B006,Journey to Mars,Science Fiction,F. Noor,4,Explorers prepare for life on a new planet.
+U009,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,4,A brave traveller enters a kingdom protected by magic.
+U009,B009,Midnight Evidence,Mystery,R. Shah,4,A journalist follows clues to uncover the truth.
+U009,B014,Beyond the Galaxy,Science Fiction,F. Noor,1,An astronaut searches for signs of life beyond Earth.
+U009,B015,Machine Learning Made Simple,Technology,A. Siddiqui,5,Simple examples explain the foundations of machine learning.
+U009,B018,The Lunar Colony,Science Fiction,M. Khan,4,Families build a new community on the Moon.
+U009,B022,Ocean Planet,Science Fiction,F. Noor,3,Scientists explore a planet covered by a vast ocean.
+U009,B026,Digital Worlds,Science Fiction,R. Shah,4,People explore a virtual world that feels almost real.
+U010,B005,The Hidden Portrait,Mystery,H. Malik,3,A missing painting leads to a family mystery.
+U010,B007,Python for Everyone,Technology,A. Siddiqui,4,A beginner-friendly guide to learning Python programming.
+U010,B010,Robots Among Us,Science Fiction,S. Ahmed,4,"A story about robots, friendship, and the future of society."
+U010,B014,Beyond the Galaxy,Science Fiction,F. Noor,4,An astronaut searches for signs of life beyond Earth.
+U010,B015,Machine Learning Made Simple,Technology,A. Siddiqui,3,Simple examples explain the foundations of machine learning.
+U010,B016,The Enchanted Library,Fantasy,Z. Iqbal,3,Books in an old library open doors to another world.
+U010,B018,The Lunar Colony,Science Fiction,M. Khan,4,Families build a new community on the Moon.
+U010,B022,Ocean Planet,Science Fiction,F. Noor,4,Scientists explore a planet covered by a vast ocean.
+U010,B023,Artificial Intelligence Today,Technology,A. Siddiqui,4,Real-world applications of AI explained for learners.
+U010,B024,The Wizard's Promise,Fantasy,Z. Iqbal,2,A young wizard must keep a difficult promise.
+U010,B026,Digital Worlds,Science Fiction,R. Shah,4,People explore a virtual world that feels almost real.
+U010,B030,Future of Computing,Technology,S. Ahmed,5,An accessible look at new ideas in computer technology.
+U011,B002,Stars Beyond Earth,Science Fiction,M. Khan,4,A space crew discovers a distant world and its secrets.
+U011,B003,The Last Algorithm,Technology,S. Ahmed,2,A young programmer solves a challenging artificial intelligence puzzle.
+U011,B004,Rivers of Time,Fantasy,N. Ali,4,A magical journey through kingdoms connected by ancient rivers.
+U011,B006,Journey to Mars,Science Fiction,F. Noor,2,Explorers prepare for life on a new planet.
+U011,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,4,A brave traveller enters a kingdom protected by magic.
+U011,B013,The Empty Station,Mystery,H. Malik,4,A railway station becomes the centre of a puzzling case.
+U011,B019,Web Development Guide,Technology,S. Ahmed,2,Learn how websites are designed and built.
+U011,B020,The Silver Phoenix,Fantasy,N. Ali,3,A legendary bird brings hope to a troubled kingdom.
+U011,B022,Ocean Planet,Science Fiction,F. Noor,3,Scientists explore a planet covered by a vast ocean.
+U011,B025,The Clockmaker's Secret,Mystery,H. Malik,5,A broken clock holds the clue to a strange disappearance.
+U011,B026,Digital Worlds,Science Fiction,R. Shah,3,People explore a virtual world that feels almost real.
+U011,B029,Case of the Blue Letter,Mystery,A. Rahman,4,A mysterious letter sends an investigator searching for answers.
+U012,B001,The Silent Forest,Mystery,A. Rahman,4,A detective investigates unusual events in a quiet village.
+U012,B003,The Last Algorithm,Technology,S. Ahmed,5,A young programmer solves a challenging artificial intelligence puzzle.
+U012,B004,Rivers of Time,Fantasy,N. Ali,4,A magical journey through kingdoms connected by ancient rivers.
+U012,B007,Python for Everyone,Technology,A. Siddiqui,4,A beginner-friendly guide to learning Python programming.
+U012,B009,Midnight Evidence,Mystery,R. Shah,3,A journalist follows clues to uncover the truth.
+U012,B015,Machine Learning Made Simple,Technology,A. Siddiqui,4,Simple examples explain the foundations of machine learning.
+U012,B017,A Study in Shadows,Mystery,R. Shah,2,A student detective solves a series of clever riddles.
+U012,B018,The Lunar Colony,Science Fiction,M. Khan,4,Families build a new community on the Moon.
+U012,B019,Web Development Guide,Technology,S. Ahmed,5,Learn how websites are designed and built.
+U012,B020,The Silver Phoenix,Fantasy,N. Ali,4,A legendary bird brings hope to a troubled kingdom.
+U012,B025,The Clockmaker's Secret,Mystery,H. Malik,3,A broken clock holds the clue to a strange disappearance.
+U012,B029,Case of the Blue Letter,Mystery,A. Rahman,3,A mysterious letter sends an investigator searching for answers.
+U013,B004,Rivers of Time,Fantasy,N. Ali,4,A magical journey through kingdoms connected by ancient rivers.
+U013,B005,The Hidden Portrait,Mystery,H. Malik,4,A missing painting leads to a family mystery.
+U013,B009,Midnight Evidence,Mystery,R. Shah,5,A journalist follows clues to uncover the truth.
+U013,B010,Robots Among Us,Science Fiction,S. Ahmed,2,"A story about robots, friendship, and the future of society."
+U013,B018,The Lunar Colony,Science Fiction,M. Khan,2,Families build a new community on the Moon.
+U013,B022,Ocean Planet,Science Fiction,F. Noor,3,Scientists explore a planet covered by a vast ocean.
+U013,B024,The Wizard's Promise,Fantasy,Z. Iqbal,2,A young wizard must keep a difficult promise.
+U013,B025,The Clockmaker's Secret,Mystery,H. Malik,4,A broken clock holds the clue to a strange disappearance.
+U013,B026,Digital Worlds,Science Fiction,R. Shah,3,People explore a virtual world that feels almost real.
+U013,B027,Python Projects Lab,Technology,M. Khan,5,Hands-on beginner projects using Python.
+U013,B029,Case of the Blue Letter,Mystery,A. Rahman,4,A mysterious letter sends an investigator searching for answers.
+U013,B030,Future of Computing,Technology,S. Ahmed,5,An accessible look at new ideas in computer technology.
+U014,B001,The Silent Forest,Mystery,A. Rahman,3,A detective investigates unusual events in a quiet village.
+U014,B004,Rivers of Time,Fantasy,N. Ali,1,A magical journey through kingdoms connected by ancient rivers.
+U014,B005,The Hidden Portrait,Mystery,H. Malik,4,A missing painting leads to a family mystery.
+U014,B006,Journey to Mars,Science Fiction,F. Noor,5,Explorers prepare for life on a new planet.
+U014,B009,Midnight Evidence,Mystery,R. Shah,2,A journalist follows clues to uncover the truth.
+U014,B014,Beyond the Galaxy,Science Fiction,F. Noor,4,An astronaut searches for signs of life beyond Earth.
+U014,B015,Machine Learning Made Simple,Technology,A. Siddiqui,4,Simple examples explain the foundations of machine learning.
+U014,B018,The Lunar Colony,Science Fiction,M. Khan,5,Families build a new community on the Moon.
+U014,B021,The Forgotten Key,Mystery,A. Rahman,4,An old key reveals secrets hidden for generations.
+U014,B023,Artificial Intelligence Today,Technology,A. Siddiqui,5,Real-world applications of AI explained for learners.
+U014,B024,The Wizard's Promise,Fantasy,Z. Iqbal,2,A young wizard must keep a difficult promise.
+U014,B025,The Clockmaker's Secret,Mystery,H. Malik,4,A broken clock holds the clue to a strange disappearance.
+U015,B004,Rivers of Time,Fantasy,N. Ali,5,A magical journey through kingdoms connected by ancient rivers.
+U015,B005,The Hidden Portrait,Mystery,H. Malik,2,A missing painting leads to a family mystery.
+U015,B007,Python for Everyone,Technology,A. Siddiqui,4,A beginner-friendly guide to learning Python programming.
+U015,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,5,A brave traveller enters a kingdom protected by magic.
+U015,B012,The Dragon's Map,Fantasy,N. Ali,4,A mysterious map guides friends on a magical adventure.
+U015,B014,Beyond the Galaxy,Science Fiction,F. Noor,3,An astronaut searches for signs of life beyond Earth.
+U015,B018,The Lunar Colony,Science Fiction,M. Khan,4,Families build a new community on the Moon.
+U015,B020,The Silver Phoenix,Fantasy,N. Ali,4,A legendary bird brings hope to a troubled kingdom.
+U015,B022,Ocean Planet,Science Fiction,F. Noor,5,Scientists explore a planet covered by a vast ocean.
+U015,B027,Python Projects Lab,Technology,M. Khan,4,Hands-on beginner projects using Python.
+U015,B029,Case of the Blue Letter,Mystery,A. Rahman,4,A mysterious letter sends an investigator searching for answers.
+U015,B030,Future of Computing,Technology,S. Ahmed,5,An accessible look at new ideas in computer technology.
+U016,B002,Stars Beyond Earth,Science Fiction,M. Khan,3,A space crew discovers a distant world and its secrets.
+U016,B004,Rivers of Time,Fantasy,N. Ali,2,A magical journey through kingdoms connected by ancient rivers.
+U016,B006,Journey to Mars,Science Fiction,F. Noor,3,Explorers prepare for life on a new planet.
+U016,B007,Python for Everyone,Technology,A. Siddiqui,3,A beginner-friendly guide to learning Python programming.
+U016,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,2,A brave traveller enters a kingdom protected by magic.
+U016,B009,Midnight Evidence,Mystery,R. Shah,5,A journalist follows clues to uncover the truth.
+U016,B013,The Empty Station,Mystery,H. Malik,4,A railway station becomes the centre of a puzzling case.
+U016,B015,Machine Learning Made Simple,Technology,A. Siddiqui,4,Simple examples explain the foundations of machine learning.
+U016,B016,The Enchanted Library,Fantasy,Z. Iqbal,3,Books in an old library open doors to another world.
+U016,B023,Artificial Intelligence Today,Technology,A. Siddiqui,4,Real-world applications of AI explained for learners.
+U016,B026,Digital Worlds,Science Fiction,R. Shah,3,People explore a virtual world that feels almost real.
+U016,B030,Future of Computing,Technology,S. Ahmed,3,An accessible look at new ideas in computer technology.
+U017,B001,The Silent Forest,Mystery,A. Rahman,4,A detective investigates unusual events in a quiet village.
+U017,B002,Stars Beyond Earth,Science Fiction,M. Khan,5,A space crew discovers a distant world and its secrets.
+U017,B004,Rivers of Time,Fantasy,N. Ali,5,A magical journey through kingdoms connected by ancient rivers.
+U017,B006,Journey to Mars,Science Fiction,F. Noor,4,Explorers prepare for life on a new planet.
+U017,B009,Midnight Evidence,Mystery,R. Shah,4,A journalist follows clues to uncover the truth.
+U017,B011,Data Science Basics,Technology,M. Khan,1,An introduction to data analysis and machine learning.
+U017,B014,Beyond the Galaxy,Science Fiction,F. Noor,3,An astronaut searches for signs of life beyond Earth.
+U017,B018,The Lunar Colony,Science Fiction,M. Khan,5,Families build a new community on the Moon.
+U017,B019,Web Development Guide,Technology,S. Ahmed,3,Learn how websites are designed and built.
+U017,B025,The Clockmaker's Secret,Mystery,H. Malik,2,A broken clock holds the clue to a strange disappearance.
+U017,B026,Digital Worlds,Science Fiction,R. Shah,5,People explore a virtual world that feels almost real.
+U017,B027,Python Projects Lab,Technology,M. Khan,2,Hands-on beginner projects using Python.
+U018,B003,The Last Algorithm,Technology,S. Ahmed,4,A young programmer solves a challenging artificial intelligence puzzle.
+U018,B004,Rivers of Time,Fantasy,N. Ali,4,A magical journey through kingdoms connected by ancient rivers.
+U018,B007,Python for Everyone,Technology,A. Siddiqui,4,A beginner-friendly guide to learning Python programming.
+U018,B011,Data Science Basics,Technology,M. Khan,4,An introduction to data analysis and machine learning.
+U018,B012,The Dragon's Map,Fantasy,N. Ali,4,A mysterious map guides friends on a magical adventure.
+U018,B014,Beyond the Galaxy,Science Fiction,F. Noor,3,An astronaut searches for signs of life beyond Earth.
+U018,B020,The Silver Phoenix,Fantasy,N. Ali,4,A legendary bird brings hope to a troubled kingdom.
+U018,B022,Ocean Planet,Science Fiction,F. Noor,3,Scientists explore a planet covered by a vast ocean.
+U018,B023,Artificial Intelligence Today,Technology,A. Siddiqui,4,Real-world applications of AI explained for learners.
+U018,B024,The Wizard's Promise,Fantasy,Z. Iqbal,4,A young wizard must keep a difficult promise.
+U018,B028,The Moonlit Castle,Fantasy,N. Ali,5,Friends discover a castle that appears only at night.
+U018,B030,Future of Computing,Technology,S. Ahmed,2,An accessible look at new ideas in computer technology.
+U019,B001,The Silent Forest,Mystery,A. Rahman,5,A detective investigates unusual events in a quiet village.
+U019,B007,Python for Everyone,Technology,A. Siddiqui,3,A beginner-friendly guide to learning Python programming.
+U019,B010,Robots Among Us,Science Fiction,S. Ahmed,2,"A story about robots, friendship, and the future of society."
+U019,B011,Data Science Basics,Technology,M. Khan,4,An introduction to data analysis and machine learning.
+U019,B013,The Empty Station,Mystery,H. Malik,4,A railway station becomes the centre of a puzzling case.
+U019,B014,Beyond the Galaxy,Science Fiction,F. Noor,2,An astronaut searches for signs of life beyond Earth.
+U019,B018,The Lunar Colony,Science Fiction,M. Khan,3,Families build a new community on the Moon.
+U019,B019,Web Development Guide,Technology,S. Ahmed,3,Learn how websites are designed and built.
+U019,B020,The Silver Phoenix,Fantasy,N. Ali,3,A legendary bird brings hope to a troubled kingdom.
+U019,B025,The Clockmaker's Secret,Mystery,H. Malik,4,A broken clock holds the clue to a strange disappearance.
+U019,B027,Python Projects Lab,Technology,M. Khan,4,Hands-on beginner projects using Python.
+U019,B030,Future of Computing,Technology,S. Ahmed,2,An accessible look at new ideas in computer technology.
+U020,B001,The Silent Forest,Mystery,A. Rahman,4,A detective investigates unusual events in a quiet village.
+U020,B002,Stars Beyond Earth,Science Fiction,M. Khan,5,A space crew discovers a distant world and its secrets.
+U020,B003,The Last Algorithm,Technology,S. Ahmed,3,A young programmer solves a challenging artificial intelligence puzzle.
+U020,B005,The Hidden Portrait,Mystery,H. Malik,4,A missing painting leads to a family mystery.
+U020,B007,Python for Everyone,Technology,A. Siddiqui,5,A beginner-friendly guide to learning Python programming.
+U020,B008,The Crystal Kingdom,Fantasy,Z. Iqbal,3,A brave traveller enters a kingdom protected by magic.
+U020,B010,Robots Among Us,Science Fiction,S. Ahmed,4,"A story about robots, friendship, and the future of society."
+U020,B016,The Enchanted Library,Fantasy,Z. Iqbal,4,Books in an old library open doors to another world.
+U020,B022,Ocean Planet,Science Fiction,F. Noor,3,Scientists explore a planet covered by a vast ocean.
+U020,B025,The Clockmaker's Secret,Mystery,H. Malik,1,A broken clock holds the clue to a strange disappearance.
+U020,B026,Digital Worlds,Science Fiction,R. Shah,3,People explore a virtual world that feels almost real.
+U020,B029,Case of the Blue Letter,Mystery,A. Rahman,2,A mysterious letter sends an investigator searching for answers.
